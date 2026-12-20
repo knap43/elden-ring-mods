@@ -25,3 +25,12 @@ Game files and unpacked game data are never committed: only the files a mod adds
 ```
 
 Runs me3 under `umu-run` with the mod's profile. Each mod keeps its own save file.
+Add `--dev` to load the practice tool as well.
+
+## Editing
+
+```
+./smithbox.sh
+```
+
+Opens Smithbox under umu. It shares the game's prefix, so only one of the two can run at a time.
