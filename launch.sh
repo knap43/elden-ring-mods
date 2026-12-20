@@ -1,13 +1,19 @@
 #!/usr/bin/env bash
 # Launch Elden Ring with one mod from this repo, through me3 under umu.
-#   ./launch.sh HearthOfAsh
+#   ./launch.sh HearthOfAsh          the mod
+#   ./launch.sh HearthOfAsh --dev    the mod plus the practice tool (tools/practice-tool)
 # Override paths with ME3_EXE and ER_EXE (ER_EXE as a Windows path; Z: is /).
 # Without ME3_EXE, me3 is looked for in ~/Games/Windows/Tools/me3, then in Convergence.
 set -euo pipefail
 cd "$(dirname "$0")"
 
 MOD="${1:?usage: ./launch.sh <ModName>}"
-PROFILE="mods/$MOD/$(ls "mods/$MOD" | grep -m1 '\.me3$')"
+if [[ "${2:-}" == "--dev" ]]; then
+    PROFILE="$(ls mods/"$MOD"/*-dev.me3 | head -1)"
+    [[ -f tools/practice-tool/dinput8.dll ]] || { echo "tools/practice-tool/dinput8.dll missing: link it to the practice tool's folder" >&2; exit 1; }
+else
+    PROFILE="$(ls mods/"$MOD"/*.me3 | grep -v -- '-dev\.me3$' | head -1)"
+fi
 ER_EXE="${ER_EXE:-Z:${HOME//\//\\}\\Games\\Windows\\Elden Ring\\Game\\eldenring.exe}"
 
 # me3: ME3_EXE if set, else the first copy found here

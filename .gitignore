@@ -10,3 +10,6 @@
 # Editors
 .vs/
 .vscode/
+
+# Local links to third-party tools (see launch.sh --dev)
+/tools/
