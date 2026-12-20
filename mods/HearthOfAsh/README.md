@@ -22,7 +22,10 @@ into a home that changes as your journey does.
 - [x] Test edit: the cleared ruins show in-game, so the mod loads (2026-12-21)
 - [ ] The house: the centre building (great arch `AEG700_032_1000`, windowed wall `AEG700_031_1001`)
   - [x] Surface enemies, the trap chest and the dead growth inside the house removed (24 parts)
-  - [ ] Walls, roof and furniture
+  - [x] Walls: a second windowed corner (`AEG700_031_1003`) closes the south-west, a stone wall (`AEG700_012_1004`) the north-east gap; the south-east gap is the back door
+  - [x] Roof: `AEG110_134_9000`, a gabled roof borrowed from another map, scaled 1.35 × 1 × 0.8
+  - [ ] Check in-game
+  - [ ] Furniture
 - [ ] Grace and bed
 - [ ] Chest and displays
 - [ ] Progress decorations
