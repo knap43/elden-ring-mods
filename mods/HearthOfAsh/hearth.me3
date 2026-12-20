@@ -1,0 +1,10 @@
+profileVersion = "v1"
+# Own save file, so vanilla and other modded saves are never touched
+savefile = "ER0000.hoa"
+
+[[supports]]
+game = "eldenring"
+
+[[package]]
+id = "hearth-of-ash"
+path = "./dist"

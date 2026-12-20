@@ -17,8 +17,8 @@ into a home that changes as your journey does.
 
 ## Status
 
-- [ ] Tooling on Arch: Mod Engine 2 (Proton-compatible fork), UXM Selective
-      Unpack and Smithbox under Wine
+- [x] Loader: me3 profile and `launch.sh` (own save file, `ER0000.hoa`)
+- [ ] Tooling: UXM Selective Unpack and Smithbox under Wine
 - [ ] Trivial test edit, to prove the mod loads
 - [ ] The house
 - [ ] Grace and bed
