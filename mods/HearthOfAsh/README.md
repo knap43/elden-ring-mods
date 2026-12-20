@@ -29,7 +29,7 @@ into a home that changes as your journey does.
         `AEG270_360_9000` middle, `AEG270_359_9001` north end, turned 180°). Its patched boards leave holes on purpose.
         (A first try with the stone roof `AEG110_134` looked like a floating stone beam from the ground.)
   - [x] Check in-game: walls, arch and back door (2026-12-21)
-  - [ ] Check the timber roof in-game
+  - [x] Check the timber roof in-game (2026-12-21)
   - [ ] Furniture
 - [ ] Grace and bed
 - [ ] Chest and displays
