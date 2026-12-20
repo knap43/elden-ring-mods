@@ -20,7 +20,9 @@ into a home that changes as your journey does.
 - [x] Loader: me3 profile and `launch.sh` (own save file, `ER0000.hoa`)
 - [ ] Tooling: UXM Selective Unpack and Smithbox under Wine
 - [ ] Trivial test edit, to prove the mod loads
-- [ ] The house
+- [ ] The house: the centre building (great arch `AEG700_032_1000`, windowed wall `AEG700_031_1001`)
+  - [x] Surface enemies, the trap chest and the dead growth inside the house removed (24 parts)
+  - [ ] Walls, roof and furniture
 - [ ] Grace and bed
 - [ ] Chest and displays
 - [ ] Progress decorations
