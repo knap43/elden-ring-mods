@@ -12,7 +12,9 @@ into a home that changes as your journey does.
 3. **Chest and displays.** A chest that opens storage; a hand-picked set of
    weapon racks that show items once you own them.
 4. **Grows with progress.** An event script reads boss and questline flags and
-   reveals trophies, books and banners (Margit, Sellen, Radahn, …).
+   reveals trophies, books and banners (Margit, Sellen, Radahn, …). The patched roof is
+   repaired along the way: the intact pieces of the same roof (`AEG270_351`, `AEG270_352`, about
+   18 m wide, so scaled to ~75% across) replace the patched ones, for instance after Margit.
 5. **Visitors.** NPCs who call at the house. Last, and the hardest.
 
 ## Status
@@ -23,8 +25,11 @@ into a home that changes as your journey does.
 - [ ] The house: the centre building (great arch `AEG700_032_1000`, windowed wall `AEG700_031_1001`)
   - [x] Surface enemies, the trap chest and the dead growth inside the house removed (24 parts)
   - [x] Walls: a second windowed corner (`AEG700_031_1003`) closes the south-west, a stone wall (`AEG700_012_1004`) the north-east gap; the south-east gap is the back door
-  - [x] Roof: `AEG110_134_9000`, a gabled roof borrowed from another map, scaled 1.35 × 1 × 0.8
-  - [ ] Check in-game
+  - [x] Roof: a weathered timber roof borrowed from another map, in three pieces (`AEG270_359_9000` south end,
+        `AEG270_360_9000` middle, `AEG270_359_9001` north end, turned 180°). Its patched boards leave holes on purpose.
+        (A first try with the stone roof `AEG110_134` looked like a floating stone beam from the ground.)
+  - [x] Check in-game: walls, arch and back door (2026-12-21)
+  - [ ] Check the timber roof in-game
   - [ ] Furniture
 - [ ] Grace and bed
 - [ ] Chest and displays
