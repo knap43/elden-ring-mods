@@ -1,0 +1,12 @@
+# Unpacked or vanilla game data never belongs here
+/unpacked/
+/game/
+*.bak
+*.prev
+# Tool output
+/build/
+/out/
+.smithbox/
+# Editors
+.vs/
+.vscode/
