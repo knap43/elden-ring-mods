@@ -33,7 +33,7 @@ into a home that changes as your journey does.
   - [ ] Furniture
 - [ ] Grace and bed
   - [x] Site of Grace "Hearth of Ash" in the house: shows in-game (2026-12-21)
-  - [ ] Check in-game: resting, the map icon and travelling to it
+  - [x] Check in-game: resting, the map icon and travelling to it (2026-12-21)
   - [ ] Bed
 - [ ] Chest and displays
 - [ ] Progress decorations
