@@ -34,7 +34,7 @@ into a home that changes as your journey does.
 - [ ] Grace and bed
   - [x] Site of Grace "Hearth of Ash" in the house: shows in-game (2026-12-21)
   - [x] Check in-game: resting, the map icon and travelling to it (2026-12-21)
-  - [ ] Bed (decorative): wooden bed `AEG228_130_9000` borrowed from another map, along the west wall in the north-west corner, at (−33.9, 65.4, −41.6); check in-game
+  - [ ] Bed (decorative): wooden bed `AEG228_130_9000` borrowed from another map, along the west wall in the north-west corner, at (−33.9, 65.0, −41.6); check in-game
 - [ ] Chest and displays
 - [ ] Progress decorations
 - [ ] Visitors
