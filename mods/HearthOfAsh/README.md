@@ -30,11 +30,12 @@ into a home that changes as your journey does.
         (A first try with the stone roof `AEG110_134` looked like a floating stone beam from the ground.)
   - [x] Check in-game: walls, arch and back door (2026-12-21)
   - [x] Check the timber roof in-game (2026-12-21)
+  - [ ] Level floor over the patchy stone and dirt
   - [ ] Furniture
 - [ ] Grace and bed
   - [x] Site of Grace "Hearth of Ash" in the house: shows in-game (2026-12-21)
   - [x] Check in-game: resting, the map icon and travelling to it (2026-12-21)
-  - [ ] Bed (decorative): wooden bed `AEG228_130_9000` borrowed from another map, along the west wall in the north-west corner, at (−33.9, 65.0, −41.6); check in-game
+  - [x] Bed (decorative): wooden bed `AEG228_130_9000` borrowed from another map, along the west wall in the north-west corner, at (−33.9, 65.0, −41.6); checked in-game (2026-12-21)
 - [ ] Chest and displays
 - [ ] Progress decorations
 - [ ] Visitors
