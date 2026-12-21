@@ -37,7 +37,7 @@ into a home that changes as your journey does.
   - [x] Check in-game: resting, the map icon and travelling to it (2026-12-21)
   - [x] Bed (decorative): wooden bed `AEG228_130_9000` borrowed from another map, along the west wall in the north-west corner, at (−33.9, 65.2, −41.6), on the boards; checked in-game (2026-12-21)
 - [ ] Chest and displays
-  - [ ] Chest (decorative; storage stays at the grace's Sort Chest): wooden chest `AEG260_031_9000` across the foot of the bed at (−33.9, 65.2, −43.55); check in-game
+  - [ ] Chest (decorative; storage stays at the grace's Sort Chest): wooden chest `AEG260_031_9000` across the foot of the bed at (−33.9, 65.2, −43.55); checked in-game (2026-12-21)
   - [ ] Displays
 - [ ] Progress decorations
 - [ ] Visitors
@@ -89,3 +89,9 @@ A Site of Grace needs all five of these; without the asset the grace stays invis
 | PlaceName "Hearth of Ash" | `msg/engus/item.msgbnd.dcx`, `item_dlc02.msgbnd.dcx` | text 619000 |
 
 Recipe: [Creating a New Gracesite](https://soulsmodding.com/doku.php?id=tutorial%3Acreating-a-new-gracesite) (Souls Modding wiki).
+
+### Unbreakable furniture
+
+Whether an asset shatters is set per model, in `AssetEnvironmentGeometryParam` (`hp`: −1 cannot break).
+The bed (`228130`) and the chest (`260031`) had `hp` 1; both are now −1, which also makes every other
+copy of those two models in the game unbreakable. Check `hp` for any new furniture model before placing it.
