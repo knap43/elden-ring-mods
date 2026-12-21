@@ -20,7 +20,7 @@ into a home that changes as your journey does.
 ## Status
 
 - [x] Loader: me3 profile and `launch.sh` (own save file, `ER0000.hoa`)
-- [ ] Tooling: UXM Selective Unpack and Smithbox under Wine
+- [x] Tooling: UXM Selective Unpack, Smithbox, WitchyBND and DarkScript3 under Wine
 - [x] Test edit: the cleared ruins show in-game, so the mod loads (2026-12-21)
 - [ ] The house: the centre building (great arch `AEG700_032_1000`, windowed wall `AEG700_031_1001`)
   - [x] Surface enemies, the trap chest and the dead growth inside the house removed (24 parts)
@@ -32,6 +32,9 @@ into a home that changes as your journey does.
   - [x] Check the timber roof in-game (2026-12-21)
   - [ ] Furniture
 - [ ] Grace and bed
+  - [x] Site of Grace "Hearth of Ash" in the house: shows in-game (2026-12-21)
+  - [ ] Check in-game: resting, the map icon and travelling to it
+  - [ ] Bed
 - [ ] Chest and displays
 - [ ] Progress decorations
 - [ ] Visitors
@@ -68,3 +71,18 @@ WINEPREFIX=~/Games/umu/tools umu-run cmd /c 'Z:\…\WitchyBND.exe Z:\…\m60_43_
 ```
 
 It writes one XML file per map object, which plain Python can read.
+
+### How the grace is built
+
+A Site of Grace needs all five of these; without the asset the grace stays invisible.
+
+| Piece | Where | ID |
+|---|---|---|
+| Grace character `c1000_9010` (NpcParam 10000000, TalkID 1000, SpEffect 10000020) | map m60_43_36_00 | entity 1043360950 |
+| Grace asset `AEG099_060_9000`, in the same spot | map | entity 1043361950 (character + 1000) |
+| Spawn point `c0000_9010` | map | entity 1043360980 (character + 30) |
+| `RegisterBonfire(1043360000, 1043361950, 0, 0, 0, 5);` first line of event 0 | `dist/event/m60_43_36_00.emevd.dcx.js`, compiled in DarkScript3 | flag 1043360000 |
+| BonfireWarpParam row, copied from Seaside Ruins (61433500) | `regulation.bin` | row 61433600, same flag and asset ID |
+| PlaceName "Hearth of Ash" | `msg/engus/item.msgbnd.dcx`, `item_dlc02.msgbnd.dcx` | text 619000 |
+
+Recipe: [Creating a New Gracesite](https://soulsmodding.com/doku.php?id=tutorial%3Acreating-a-new-gracesite) (Souls Modding wiki).
