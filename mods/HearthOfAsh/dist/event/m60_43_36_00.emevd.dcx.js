@@ -395,5 +395,3 @@ $Event(1043363704, Restart, function() {
     SetEventFlagID(1043369200, OFF);
     EndEvent();
 });
-
-
