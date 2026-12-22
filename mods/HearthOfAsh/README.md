@@ -30,15 +30,15 @@ into a home that changes as your journey does.
         (A first try with the stone roof `AEG110_134` looked like a floating stone beam from the ground.)
   - [x] Check in-game: walls, arch and back door (2026-12-21)
   - [x] Check the timber roof in-game (2026-12-21)
-  - [ ] Boards under the roof, so it is closed from inside: six floor-board tiles `AEG030_737_9006`–`9011`, turned upside down
+  - [x] Boards under the roof, so it is closed from inside: six floor-board tiles `AEG030_737_9006`–`9011`, turned upside down
     and tilted to the roof's 24° pitch (rotation Z 155.89° on the door side, 204.11° on the bed side), 0.35 m below the
-    roof's surface; the roof is one gable, ridge at x −29.65, height 73.6; check in-game
+    roof's surface; the roof is one gable, ridge at x −29.65, height 73.6; checked (2026-12-22)
   - [x] Level floor over the patchy stone and dirt: six wooden board tiles `AEG030_737_9000`–`9005` at height 54.31 (2 × 3, z scaled to 0.8; the model's origin is 11.04 m below the boards' top); checked in-game (2026-12-21)
   - [x] Doorway: wall up most of the great arch, leaving a smaller door; checked in-game (2026-12-22)
     - Stone archway with an open wooden double door `AEG270_768_9000` set into the arch at (−23.81, 65.3, −48.25), turned −90°
     - Hand-patched planks: a plank wall `AEG030_735_9000` (scaled 1.1 × 0.6) fills the arch above the door at (−23.9, 70.9, −48.31);
       a plank panel `AEG030_918_9000` (height × 1.15) closes the gap north of the door at (−23.9, 65.3, −44.6)
-  - [ ] Wall repair: holes and broken wall tops, patched with planks; check in-game
+  - [x] Wall repair: holes and broken wall tops, patched with planks; checked (2026-12-22)
     - Plank wall `AEG030_735_9001` (scaled 0.65 × 0.9) over the crumbled end of the shelves' wall, near the door corner, at (−25.7, 65.3, −39.7);
       a second, shorter one `AEG030_735_9002` (scaled 0.65 × 0.5) on top of it, up to the roof, at (−25.7, 69.5, −39.75);
       a third `AEG030_735_9003` (scaled 0.65 × 0.8) to its left, under the roof's peak, at (−29.9, 69.3, −39.7)
