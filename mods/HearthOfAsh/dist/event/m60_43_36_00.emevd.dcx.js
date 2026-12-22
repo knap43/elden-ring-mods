@@ -13,6 +13,8 @@ $Event(0, Default, function() {
     RegisterBonfire(1043360000, 1043361950, 0, 0, 0, 5);
     // Hearth of Ash: anvil helper (invisible c0100, uncapped talk t602096000), set up as at the Church of Elleh
     $InitializeEvent(0, 1043360710, 1043360710);
+    // Hearth of Ash: nomadic merchant (c3200, Twin Maiden Husks' shop t600096000), arrives once Margit is defeated
+    $InitializeEvent(0, 1043360720, 1043360720);
     $InitializeEvent(1, 1043362210, 1043360213, 30, 430008500);
     $InitializeEvent(2, 1043362210, 1043360214, 30, 430008501);
     $InitializeEvent(3, 1043362210, 1043360215, 30, 430008502);
@@ -402,4 +404,17 @@ $Event(1043363704, Restart, function() {
 $Event(1043360710, Restart, function(chrEntityId) {
     DisableCharacterGravity(chrEntityId);
     DisableCharacterCollision(chrEntityId);
+});
+
+// Hearth of Ash: the nomadic merchant stays away until Margit is defeated (flag 10000850), then sits as a friendly NPC
+// (team type and seated animation 930003 as for Kale at the Church of Elleh, event 1042363720)
+$Event(1043360720, Restart, function(chrEntityId) {
+    DisableNetworkSync();
+    if (!EventFlag(10000850)) {
+        DisableCharacter(chrEntityId);
+        WaitFor(EventFlag(10000850));
+        EnableCharacter(chrEntityId);
+    }
+    SetCharacterTeamType(chrEntityId, TeamType.FriendlyNPC);
+    ForceAnimationPlayback(chrEntityId, 930003, false, false, false);
 });

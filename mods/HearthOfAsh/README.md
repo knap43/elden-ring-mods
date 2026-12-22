@@ -77,7 +77,14 @@ into a home that changes as your journey does.
     - Test with Elleh's own `t602006000`: the capped menu opens, so the helper is sound. The earlier failure: the
       wait patch never reached the game, because WitchyBND under umu-run can return before it has written the
       repacked binder. Always wait for the .dcx to change, then unpack it again and check the bytes before shipping
-  - [ ] Merchant with the Twin Maiden Husks' stock, arriving once Margit is defeated
+  - [ ] Nomadic merchant with the Twin Maiden Husks' stock, arriving once Margit is defeated; check in-game
+    - `c3200_9100` (entity 1043360720): model c3200 (nomadic merchants, Kalé), NpcParam 32001110 (a generic
+      "Nomadic Merchant"), ThinkParam 32000000 (Kalé's), at (−26.0, 65.2, −52.0)
+    - Talk `t600096000`: a copy of the Husks' own `t600001110` from `m11_10_00_00.talkesdbnd.dcx` (internal name changed),
+      added to the open-world binder. It is voiceless, as the Husks are, and reads and sets the same Roundtable flags
+      (11109xxx), so stock and Bell Bearings are shared with the Husks
+    - Event 1043360720 keeps him disabled until Margit's defeat flag 10000850, then sets team Friendly NPC and plays the
+      seated animation 930003, as Kalé's event 1042363720 does
 - [ ] Progress decorations
 - [ ] Visitors
 
