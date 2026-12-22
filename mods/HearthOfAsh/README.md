@@ -65,7 +65,7 @@ into a home that changes as your journey does.
       once you own a chosen item; a "donate" talk menu for a curated list of items.
 - [ ] Hub services, so the house can stand in for the Roundtable Hold
   - [ ] Anvil with uncapped upgrades; check in-game
-    - Built as at the Church of Elleh: the anvil `AEG099_308_9000` at (−34.44, 65.41, −53.19), placed by hand in Smithbox, is scenery, and an invisible helper `c0100_9100`
+    - Built as at the Church of Elleh: the anvil `AEG099_308_9000` at (−34.44, 65.21, −53.19), placed by hand in Smithbox, is scenery, and an invisible helper `c0100_9100`
       (entity 1043360710, NpcParam 500010000, ThinkParam 500000000) stands inside it and carries the talk script
     - Elleh's script `t602006000` opens `OpenEnhanceShop(1)`, the capped smithing table; Hewg's opens `OpenEnhanceShop(0)`.
       Ours, `t602096000`, is a byte-for-byte copy of Elleh's with that argument set to 0 (and its internal name changed),
