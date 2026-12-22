@@ -41,7 +41,6 @@ into a home that changes as your journey does.
       (z −46.7, scale 0.35 × 1.1), `9003` south of it (z −50.43, 0.75 × 1.1), `9004` above it (z −48.25, y 68.1, 0.76 × 0.57)
     - Frame: posts `9005`/`9006` at z −47.15 and −49.35 (scale 0.08 × 0.57 × 1.4), lintel `9007` at y 68.0 (0.85 × 0.05 × 1.4);
       the opening is about 2 m wide and 2.7 m tall
-    - Leftover to delete in Smithbox: the ObjAct event "ObjAct Hearth of Ash front door"
     - Earlier, now gone:
       - Stone archway with an open wooden double door `AEG270_768_9000` set into the arch at (−23.81, 65.3, −48.25), turned −90°
     - Hand-patched planks: a plank wall `AEG030_735_9000` (scaled 1.1 × 0.6) fills the arch above the door at (−23.9, 70.9, −48.31);
