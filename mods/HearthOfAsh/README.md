@@ -40,6 +40,8 @@ into a home that changes as your journey does.
       a second, shorter one `AEG030_735_9002` (scaled 0.65 × 0.5) on top of it, up to the roof, at (−25.7, 69.5, −39.75);
       a third `AEG030_735_9003` (scaled 0.65 × 0.8) to its left, under the roof's peak, at (−29.9, 69.3, −39.7)
     - Plank panel `AEG030_918_9001` over the seam where the two corner pieces meet in the bed's wall, at (−35.6, 65.3, −46.7), turned 90°
+    - South wall (Smithbox's "west"): plank wall `AEG030_735_9004` (scaled 0.7 × 0.75) over the crumbled top under the roof at
+      (−30.3, 68.8, −53.45); small nailed-plank patch `AEG270_236_9000` (scaled 0.6) over the two low holes at (−31.2, 65.8, −53.4)
     - Note: Smithbox's compass treats +z as east and −x as north; these notes call the bed's wall "west" and the shelves' wall "north"
   - [ ] Lights: candles and wall sconces
   - [ ] Furniture
