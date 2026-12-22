@@ -1,0 +1,3 @@
+#include "resource.h"
+
+IDR_CONFIG RT_TEXT "config.ini"

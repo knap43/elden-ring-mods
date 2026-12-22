@@ -1,0 +1,10 @@
+profileVersion = "v1"
+# Own save file, so vanilla and other modded saves are never touched
+savefile = "ER0000.scam"
+
+[[supports]]
+game = "eldenring"
+
+# A native plugin only: it reads its config.ini from its own folder (dist/)
+[[natives]]
+path = "./dist/ShoulderCam.dll"

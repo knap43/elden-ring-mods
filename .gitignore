@@ -17,3 +17,6 @@
 # DarkScript3 by-products: backups, and the unchanged shared event library it copies in for linking
 *.bak
 /mods/*/dist/event/common_func.emevd.dcx
+
+# Per-mod build output (fetched libraries, object files)
+/mods/*/build/

@@ -1,0 +1,14 @@
+profileVersion = "v1"
+# Development profile: the mod plus the Elden Ring Practice Tool (teleport, positions, debug flags).
+# Never ship this one. tools/practice-tool is a local, gitignored link to the tool's folder.
+# Hold right shift while the game starts to open the tool.
+savefile = "ER0000.scam"
+
+[[supports]]
+game = "eldenring"
+
+[[natives]]
+path = "./dist/ShoulderCam.dll"
+
+[[natives]]
+path = "../../tools/practice-tool/dinput8.dll"
