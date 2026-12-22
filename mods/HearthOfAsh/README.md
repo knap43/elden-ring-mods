@@ -70,6 +70,8 @@ into a home that changes as your journey does.
     - Elleh's script `t602006000` opens `OpenEnhanceShop(1)`, the capped smithing table; Hewg's opens `OpenEnhanceShop(0)`.
       Ours, `t602096000`, is a byte-for-byte copy of Elleh's with that argument set to 0 (and its internal name changed),
       added to `script/talk/m60_00_00_00.talkesdbnd.dcx`. The game's own anvils are untouched.
+      The menu's wait condition must name the menu that opens: 9 for the uncapped menu (Hewg), 25 for the capped one
+      (Elleh). With 25 left in, the menu closed at once; ours now waits on 9 (byte 0x2065 of the .esd, 0x59 → 0x49).
       Note: this ships the whole open-world talk binder, so another mod that changes it would need merging.
     - Event 1043360710 turns off the helper's gravity and collision (as event 1042360750 does at Elleh)
   - [ ] Merchant with the Twin Maiden Husks' stock, arriving once Margit is defeated
