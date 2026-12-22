@@ -410,12 +410,11 @@ $Event(1043360710, Restart, function(chrEntityId) {
 // (team type and seated animation 930003 as for Kale at the Church of Elleh, event 1042363720)
 $Event(1043360720, Restart, function(chrEntityId) {
     DisableNetworkSync();
-    // TEST: Margit condition switched off so the merchant is always present; restore the five lines below after testing
-    // if (!EventFlag(10000850)) {
-    //     DisableCharacter(chrEntityId);
-    //     WaitFor(EventFlag(10000850));
-    //     EnableCharacter(chrEntityId);
-    // }
+    if (!EventFlag(10000850)) {
+        DisableCharacter(chrEntityId);
+        WaitFor(EventFlag(10000850));
+        EnableCharacter(chrEntityId);
+    }
     SetCharacterTeamType(chrEntityId, TeamType.FriendlyNPC);
     ForceAnimationPlayback(chrEntityId, 930003, false, false, false);
 });

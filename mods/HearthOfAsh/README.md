@@ -89,7 +89,7 @@ into a home that changes as your journey does.
     - Test with Elleh's own `t602006000`: the capped menu opens, so the helper is sound. The earlier failure: the
       wait patch never reached the game, because WitchyBND under umu-run can return before it has written the
       repacked binder. Always wait for the .dcx to change, then unpack it again and check the bytes before shipping
-  - [ ] Nomadic merchant with the Twin Maiden Husks' stock, arriving once Margit is defeated; shop checked, restore the Margit condition (test build)
+  - [ ] Nomadic merchant with the Twin Maiden Husks' stock, arriving once Margit is defeated; shop checked; Margit condition restored (compile in DarkScript3, then check he is absent before Margit)
     - `c3200_9100` (entity 1043360720): model c3200 (nomadic merchants, Kalé), NpcParam 32001110 (a generic
       "Nomadic Merchant"), ThinkParam 32000000 (Kalé's), at (−25.05, 64.80, −52.21), turned 180° to face in-game north
     - Talk `t600096000`: a copy of the Husks' own `t600001110` from `m11_10_00_00.talkesdbnd.dcx` (internal name changed),
