@@ -4,7 +4,7 @@ Fight music plays only in fights that show a boss health bar (story and legacy-d
 night bosses, evergaols, dungeon bosses). Ordinary fights, groups of enemies and camps included, stay quiet,
 while the ambient music of each area plays on as usual.
 
-*(in development)*
+*(working; checked in-game 2026-12-23)*
 
 ## Plan
 
@@ -22,7 +22,7 @@ while the ambient music of each area plays on as usual.
     stopped field bosses from reaching them: the Tree Sentinel then had no health bar
 - [x] Silence it for ordinary enemies: every `threatLv` of 1 set to 0 (5,941 rows), bosses and field bosses untouched,
   sound table back to vanilla. Side effect: no "about to be spotted" stealth eye over ordinary enemies (threat 0 hides it)
-- [ ] Check in-game: a camp or group of enemies (test case), the Tree Sentinel (music and health bar), a main boss
+- [x] Check in-game: a camp or group of enemies (test case), the Tree Sentinel (music and health bar), a main boss; works (2026-12-23)
 
 ## Running
 
