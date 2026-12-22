@@ -46,14 +46,11 @@ into a home that changes as your journey does.
     - South wall (Smithbox's "west"): plank wall `AEG030_735_9004` (scaled 0.7 × 0.75) over the crumbled top under the roof at
       (−30.3, 68.8, −53.45); small nailed-plank patch `AEG270_236_9000` (scaled 0.6) over the two low holes at (−31.2, 65.8, −53.4)
     - Note: Smithbox's compass treats +z as east and −x as north; these notes call the bed's wall "west" and the shelves' wall "north"
-  - [ ] Lights: candles and wall sconces, all with built-in flames (`AssetModelSfxParam`, e.g. sfx 810202); check in-game
-    - Wall sconces `AEG217_001_9000`–`9003` at height 67.6: bed wall at z −45.0 and −50.5 (turned −90°), above the bed's head
-      on the shelves' wall at x −32.5 (0°), south wall at x −32.5 (180°); the model's back is its local z = 0
-    - Candles `AEG020_992_9000` on top of the chest at (−33.9, 66.15, −43.55)
-    - First test: no flames. Open-world placements of effect-carrying assets (e.g. the coal pot `AEG099_309_9000` at the
-      Church of Elleh) use `AssetSfxParamRelativeID` 0, ours had −1, so all five are now 0. If they still do not burn, the
-      flame effects are likely missing from the open world's effect bank; fallbacks that burn in the open world: coal pot
-      `AEG099_304`/`309` (sfx 803450), candle with red flowers `AEG099_139` (sfx 800400), metal brazier `AEG099_047` (sfx 800023)
+  - [x] Lights: candles `AEG020_992_9000` on top of the chest at (−33.9, 66.15, −43.55); checked (2026-12-22)
+    - Placed effect assets need `AssetSfxParamRelativeID` 0 to show their built-in flame (copies of non-effect assets carry −1)
+    - Castle wall sconces `AEG217_001` were tried and removed: their flame (sfx 810202) is not in the open world's effect bank.
+      Lights that do burn out here: coal pot `AEG099_304`/`309` (sfx 803450), candle with red flowers `AEG099_139`
+      (sfx 800400), metal brazier `AEG099_047` (sfx 800023), candles `AEG020_992`
   - [ ] Furniture
 - [ ] Grace and bed
   - [x] Site of Grace "Hearth of Ash" in the house: shows in-game (2026-12-21)
