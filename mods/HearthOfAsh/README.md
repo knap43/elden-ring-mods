@@ -35,10 +35,15 @@ into a home that changes as your journey does.
     roof's surface; the roof is one gable, ridge at x −29.65, height 73.6; checked (2026-12-22)
   - [x] Level floor over the patchy stone and dirt: six wooden board tiles `AEG030_737_9000`–`9005` at height 54.31 (2 × 3, z scaled to 0.8; the model's origin is 11.04 m below the boards' top); checked in-game (2026-12-21)
   - [x] Doorway: wall up most of the great arch, leaving a smaller door; checked in-game (2026-12-22)
-  - [ ] Working front door (check in-game): a copy of the basement treasure-room door `AEG004_970_1001` (entity 1043361545)
-    at the doorway, with its own ObjAct event "ObjAct Hearth of Ash front door" (ObjAct 1110064, flag 1043360545) copied from
-    the basement door's; no event script needed. Replaces the static open double door `AEG270_768_9000` (to delete in Smithbox)
-    - Stone archway with an open wooden double door `AEG270_768_9000` set into the arch at (−23.81, 65.3, −48.25), turned −90°
+  - [ ] Doorway rebuilt as a plank-framed square opening (check in-game); the door experiment was dropped and the stone archway
+    with its double door (`AEG270_768_9000`, 5.5 m wide) and the copied basement door were deleted by hand
+    - Plank panels (`AEG030_918`, turned −90°, at x −23.9) fill the rest of the old arch: `9002` north of the opening
+      (z −46.7, scale 0.35 × 1.1), `9003` south of it (z −50.43, 0.75 × 1.1), `9004` above it (z −48.25, y 68.1, 0.76 × 0.57)
+    - Frame: posts `9005`/`9006` at z −47.15 and −49.35 (scale 0.08 × 0.57 × 1.4), lintel `9007` at y 68.0 (0.85 × 0.05 × 1.4);
+      the opening is about 2 m wide and 2.7 m tall
+    - Leftover to delete in Smithbox: the ObjAct event "ObjAct Hearth of Ash front door"
+    - Earlier, now gone:
+      - Stone archway with an open wooden double door `AEG270_768_9000` set into the arch at (−23.81, 65.3, −48.25), turned −90°
     - Hand-patched planks: a plank wall `AEG030_735_9000` (scaled 1.1 × 0.6) fills the arch above the door at (−23.9, 70.9, −48.31);
       a plank panel `AEG030_918_9000` (height × 1.15) closes the gap north of the door at (−23.9, 65.3, −44.6)
   - [x] Wall repair: holes and broken wall tops, patched with planks; checked (2026-12-22)
