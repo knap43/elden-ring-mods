@@ -9,6 +9,13 @@ while the ambient music of each area plays on as usual.
 ## Plan
 
 - [ ] Find what starts fight music outside boss fights (regulation.bin music params, NPC params or event scripts)
+  - Most areas have a "battle" version of their theme (about 25: Limgrave, Caelid, Liurnia, Stormveil, catacombs,
+    caves, tunnels…); the game switches to it when enemies engage you. Boss and field-boss fights use their own tracks
+  - Suspected trigger: `SoundCommonIngameParam` (regulation.bin), 14 unlabelled rows of key/value strings; rows 400–402
+    and 500–502 hold the same values (5, 2, 1.5), which look like battle thresholds. Undocumented (no wiki page, no
+    Smithbox row names, Nightreign's copy unnamed too)
+  - Test 1: rows 400, 401, 500, 501 set to 999 and 402, 502 to 999.0 (vanilla 5, 2, 1.5); check in-game
+  - Fallback if the params are not it: replace each area's battle track with its normal one in the sound archives (sd)
 - [ ] Silence it for everything without a boss health bar, keeping ambient music and every boss theme
 - [ ] Check in-game: a camp or group of enemies (test case), a field boss, a main boss
 
