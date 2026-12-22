@@ -30,6 +30,9 @@ into a home that changes as your journey does.
         (A first try with the stone roof `AEG110_134` looked like a floating stone beam from the ground.)
   - [x] Check in-game: walls, arch and back door (2026-12-21)
   - [x] Check the timber roof in-game (2026-12-21)
+  - [ ] Boards under the roof, so it is closed from inside: six floor-board tiles `AEG030_737_9006`–`9011`, turned upside down
+    and tilted to the roof's 24° pitch (rotation Z 155.89° on the door side, 204.11° on the bed side), 0.35 m below the
+    roof's surface; the roof is one gable, ridge at x −29.65, height 73.6; check in-game
   - [x] Level floor over the patchy stone and dirt: six wooden board tiles `AEG030_737_9000`–`9005` at height 54.31 (2 × 3, z scaled to 0.8; the model's origin is 11.04 m below the boards' top); checked in-game (2026-12-21)
   - [x] Doorway: wall up most of the great arch, leaving a smaller door; checked in-game (2026-12-22)
     - Stone archway with an open wooden double door `AEG270_768_9000` set into the arch at (−23.81, 65.3, −48.25), turned −90°
