@@ -31,7 +31,7 @@ into a home that changes as your journey does.
   - [x] Check in-game: walls, arch and back door (2026-12-21)
   - [x] Check the timber roof in-game (2026-12-21)
   - [x] Level floor over the patchy stone and dirt: six wooden board tiles `AEG030_737_9000`–`9005` at height 54.31 (2 × 3, z scaled to 0.8; the model's origin is 11.04 m below the boards' top); checked in-game (2026-12-21)
-  - [ ] Doorway: wall up most of the great arch, leaving a smaller door; check in-game
+  - [x] Doorway: wall up most of the great arch, leaving a smaller door; checked in-game (2026-12-22)
     - Stone archway with an open wooden double door `AEG270_768_9000` set into the arch at (−23.81, 65.3, −48.25), turned −90°
     - Hand-patched planks: a plank wall `AEG030_735_9000` (scaled 1.1 × 0.6) fills the arch above the door at (−23.9, 70.9, −48.31);
       a plank panel `AEG030_918_9000` (height × 1.15) closes the gap north of the door at (−23.9, 65.3, −44.6)
