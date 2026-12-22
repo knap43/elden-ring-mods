@@ -38,10 +38,11 @@ into a home that changes as your journey does.
   - [x] Bed (decorative): wooden bed `AEG228_130_9000` borrowed from another map, along the west wall in the north-west corner, at (−33.9, 65.2, −41.6), on the boards; checked in-game (2026-12-21)
 - [ ] Chest and displays
   - [ ] Chest (decorative; storage stays at the grace's Sort Chest): wooden chest `AEG260_031_9000` across the foot of the bed at (−33.9, 65.2, −43.55); checked in-game (2026-12-21)
-  - [ ] Displays (static; tying them to progress can come later), all at height 65.2; check in-game
+  - [ ] Displays (static for now), at height 65.2; check in-game
     - Shelves `AEG217_084_9000` (books, scrolls, candles) against the north wall at (−29.6, −40.05), turned 180°
-    - Weapon rack `AEG217_105_9000` (swords, sheaths) against the north wall at (−26.6, −40.05)
-    - Armour stand `AEG217_220_9000` by the west wall at (−34.4, −50.5), turned −90° to face the room
+    - A weapon rack and armour stand were tried and removed (2026-12-22): Elden Ring cannot put the player's own
+      gear on a display. Ideas for later: a mannequin character dressed via `CharaInitParam`; displays that appear
+      once you own a chosen item; a "donate" talk menu for a curated list of items.
 - [ ] Progress decorations
 - [ ] Visitors
 
@@ -96,6 +97,5 @@ Recipe: [Creating a New Gracesite](https://soulsmodding.com/doku.php?id=tutorial
 ### Unbreakable furniture
 
 Whether an asset shatters is set per model, in `AssetEnvironmentGeometryParam` (`hp`: −1 cannot break).
-The bed (`228130`), the chest (`260031`), the weapon rack (`217105`) and the armour stand (`217220`) had `hp` 1;
-all are now −1, which also makes every other copy of those models in the game unbreakable. The shelves (`217084`)
-were −1 already. Check `hp` for any new furniture model before placing it.
+The bed (`228130`) and the chest (`260031`) had `hp` 1; both are now −1, which also makes every other
+copy of those two models in the game unbreakable. The shelves (`217084`) were −1 already. Check `hp` for any new furniture model before placing it.
