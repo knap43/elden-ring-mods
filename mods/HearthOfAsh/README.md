@@ -37,10 +37,14 @@ into a home that changes as your journey does.
   - [x] Doorway: wall up most of the great arch, leaving a smaller door; checked in-game (2026-12-22)
   - [ ] Doorway rebuilt as a plank-framed square opening (check in-game); the door experiment was dropped and the stone archway
     with its double door (`AEG270_768_9000`, 5.5 m wide) and the copied basement door were deleted by hand
-    - Plank panels (`AEG030_918`, turned −90°, at x −23.9) fill the rest of the old arch: `9002` north of the opening
-      (z −46.7, scale 0.35 × 1.1), `9003` south of it (z −50.43, 0.75 × 1.1), `9004` above it (z −48.25, y 68.1, 0.76 × 0.57)
-    - Frame: posts `9005`/`9006` at z −47.15 and −49.35 (scale 0.08 × 0.57 × 1.4), lintel `9007` at y 68.0 (0.85 × 0.05 × 1.4);
-      the opening is about 2 m wide and 2.7 m tall
+    - Scaling an asset does not scale its collision, so every piece is placed so its unscaled collision stays out of the opening
+    - Plank panels (`AEG030_918`, turned −90°) fill the rest of the old arch at full width: `9002` north of the opening
+      (z −45.68, x −23.85, scale 1 × 1.1), `9003` south of it (z −50.82, x −23.85, 1 × 1.1); their edges meet the opening at
+      z −47.25 and −49.25; `9004` above it (z −48.25, y 68.1, 0.76 × 0.57; its collision is above head height)
+    - Frame from single boards `AEG030_715` (2.5 × 0.43 × 0.1 m, origin at one end): upright posts `9000`/`9001` at
+      (−23.73, 65.3, −47.2) and (−23.73, 65.3, −49.3), rotation Z 90°, unscaled; lintel `9002`/`9003` at (−23.9, 67.8, −48.25),
+      turned −90° and +90° so the two halves run out from the centre, scale (0.52, 1, 4.3); opening about 1.9 × 2.5 m
+    - A first frame of scaled-down `AEG030_918` panels blocked the doorway completely with their full-size collision
     - Earlier, now gone:
       - Stone archway with an open wooden double door `AEG270_768_9000` set into the arch at (−23.81, 65.3, −48.25), turned −90°
     - Hand-patched planks: a plank wall `AEG030_735_9000` (scaled 1.1 × 0.6) fills the arch above the door at (−23.9, 70.9, −48.31);
