@@ -50,6 +50,10 @@ into a home that changes as your journey does.
     - Wall sconces `AEG217_001_9000`–`9003` at height 67.6: bed wall at z −45.0 and −50.5 (turned −90°), above the bed's head
       on the shelves' wall at x −32.5 (0°), south wall at x −32.5 (180°); the model's back is its local z = 0
     - Candles `AEG020_992_9000` on top of the chest at (−33.9, 66.15, −43.55)
+    - First test: no flames. Open-world placements of effect-carrying assets (e.g. the coal pot `AEG099_309_9000` at the
+      Church of Elleh) use `AssetSfxParamRelativeID` 0, ours had −1, so all five are now 0. If they still do not burn, the
+      flame effects are likely missing from the open world's effect bank; fallbacks that burn in the open world: coal pot
+      `AEG099_304`/`309` (sfx 803450), candle with red flowers `AEG099_139` (sfx 800400), metal brazier `AEG099_047` (sfx 800023)
   - [ ] Furniture
 - [ ] Grace and bed
   - [x] Site of Grace "Hearth of Ash" in the house: shows in-game (2026-12-21)
