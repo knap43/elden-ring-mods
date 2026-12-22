@@ -35,7 +35,7 @@ into a home that changes as your journey does.
     roof's surface; the roof is one gable, ridge at x −29.65, height 73.6; checked (2026-12-22)
   - [x] Level floor over the patchy stone and dirt: six wooden board tiles `AEG030_737_9000`–`9005` at height 54.31 (2 × 3, z scaled to 0.8; the model's origin is 11.04 m below the boards' top); checked in-game (2026-12-21)
   - [x] Doorway: wall up most of the great arch, leaving a smaller door; checked in-game (2026-12-22)
-  - [ ] Doorway rebuilt as a plank-framed square opening (check in-game); the door experiment was dropped and the stone archway
+  - [x] Doorway rebuilt as a plank-framed square opening, checked in-game (2026-12-22); the door experiment was dropped and the stone archway
     with its double door (`AEG270_768_9000`, 5.5 m wide) and the copied basement door were deleted by hand
     - Scaling an asset does not scale its collision, so every piece is placed so its unscaled collision stays out of the opening
     - Plank panels (`AEG030_918`, turned −90°) fill the rest of the old arch at full width: `9002` north of the opening
