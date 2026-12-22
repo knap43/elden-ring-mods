@@ -10,5 +10,12 @@ game = "eldenring"
 [[natives]]
 path = "./dist/ShoulderCam.dll"
 
+# Better Camera by Aporiuss (Nexus 10664): pulls the camera back for large enemies by rewriting LockCamParam
+# rows in memory; it hooks no code, so it stacks with ShoulderCam. Not redistributed here: tools/bettercamera is
+# a local, gitignored link to its folder. Optional, so the profile still launches without it.
+[[natives]]
+path = "../../tools/bettercamera/bettercamera.dll"
+optional = true
+
 [[natives]]
 path = "../../tools/practice-tool/dinput8.dll"

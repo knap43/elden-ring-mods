@@ -31,7 +31,24 @@ distance are in its `[zoom]` section.
       `start-enabled`; the hotkey loop now sleeps between polls (the original kept a CPU core busy)
 - [x] Build with mingw-w64 (`./build.sh`): GLM swizzles as functions, explicit hook-target casts
 - [ ] Load through me3
+- [ ] Check alongside Better Camera: a large enemy (Tree Sentinel, a troll) with and without lock-on
 - [ ] Check in-game: toggle, shoulder swap, zoom with walls behind you, lock-on, resting and talking to NPCs
+
+## Works with Better Camera
+
+[Better Camera](https://www.nexusmods.com/eldenring/mods/10664) by Aporiuss pulls the camera back for large enemies.
+It does this by rewriting the enemy's `LockCamParam` row (distance and height) in memory, and patches no game code;
+ShoulderCam hooks the camera code and reads the resulting distance each frame. So the two stack: Better Camera decides
+how far back the game wants the camera, ShoulderCam shifts it to the shoulder and adds its zoom on top (up to Better
+Camera's 13 m cap plus `[zoom] max`). Locked on, ShoulderCam steps aside (`lockon-vanilla`) and Better Camera applies
+untouched. Its optional mouse-wheel control is off by default and doesn't clash with Page Up / Page Down.
+
+Both profiles load it as an optional native from `tools/bettercamera/`, a local, gitignored link to its folder
+(it isn't redistributed here). To set it up, extract its `BetterCamera` folder somewhere and link it:
+
+```
+ln -s ~/Games/Windows/Tools/BetterCamera tools/bettercamera
+```
 
 ## Building
 

@@ -1,0 +1,85 @@
+ShoulderCam > Process base address: 0000000140000000
+ShoulderCam > System page size: 4096
+ShoulderCam > System allocation granularity: 65536
+ShoulderCam > Pattern: 48 8d 45 00 4d 8b c6 4c 8d 4c 24 ?? 48 89 44 24 ?? 
+ShoulderCam > Checking region: 0000000140000000 Z:\home\knap\Games\Windows\Elden Ring\Game\eldenring.exe
+ShoulderCam > Found signature at 00000001403b644f
+ShoulderCam > Hook target (HookGetCameraData): 00000001403b644f (rel: 0x3b644f)
+ShoulderCam > Pattern: 0f b6 08 0f 28 d7 41 0f 28 c8 66 0f 6e c1 0f 5b c0 
+ShoulderCam > Checking region: 0000000140000000 Z:\home\knap\Games\Windows\Elden Ring\Game\eldenring.exe
+ShoulderCam > Found signature at 00000001403b1392
+ShoulderCam > Hook target (HookCameraSettings): 00000001403b1392 (rel: 0x3b1392)
+ShoulderCam > Pattern: 0f 29 ?? ?? ?? ?? ?? 0f 29 ?? ?? ?? ?? ?? 48 83 3d ?? ?? ?? ?? ?? 48 89 ac ?? ?? ?? ?? ?? 75 ?? 
+ShoulderCam > Checking region: 0000000140000000 Z:\home\knap\Games\Windows\Elden Ring\Game\eldenring.exe
+ShoulderCam > Found signature at 00000001403b66f9
+ShoulderCam > Hook target (HookCameraOffset): 00000001403b66f9 (rel: 0x3b66f9)
+ShoulderCam > Pattern: 4c 8d 44 24 60 0f 29 44 24 50 48 8b c8 f3 0f 10 83 ?? ?? 00 00 
+ShoulderCam > Checking region: 0000000140000000 Z:\home\knap\Games\Windows\Elden Ring\Game\eldenring.exe
+ShoulderCam > Found signature at 00000001403bac16
+ShoulderCam > Pattern: ba ?? ?? 00 00 48 8b cf 0f 29 75 d0 f3 0f 11 44 24 20 e8 ?? ?? ?? ?? 
+ShoulderCam > Checking region: 0000000140000000 Z:\home\knap\Games\Windows\Elden Ring\Game\eldenring.exe
+ShoulderCam > Found signature at 00000001403b755d
+ShoulderCam > Hook target (HookCollisionOffset): 00000001403b755d (rel: 0x3b755d)
+ShoulderCam > Pattern: 0f 59 d4 0f 59 d0 0f 58 55 e0 0f 29 53 40 48 8b 4d 00 
+ShoulderCam > Checking region: 0000000140000000 Z:\home\knap\Games\Windows\Elden Ring\Game\eldenring.exe
+ShoulderCam > Found signature at 00000001403b7631
+ShoulderCam > Hook target (HookCollisionAdjust): 00000001403b7631 (rel: 0x3b7631)
+ShoulderCam > Pattern: 0f 28 99 ?? ?? 00 00 0f 28 a1 ?? ?? 00 00 44 0f 28 cb 44 0f 5c cc 
+ShoulderCam > Checking region: 0000000140000000 Z:\home\knap\Games\Windows\Elden Ring\Game\eldenring.exe
+ShoulderCam > Found signature at 00000001403b9b09
+ShoulderCam > Hook target (HookTargetOffset): 00000001403b9b17 (rel: 0x3b9b17)
+ShoulderCam > Pattern: f3 44 0f 10 ae ?? ?? 00 00 41 0f 28 e5 f3 41 0f 59 e5 0f 2f e5 
+ShoulderCam > Checking region: 0000000140000000 Z:\home\knap\Games\Windows\Elden Ring\Game\eldenring.exe
+ShoulderCam > Found signature at 00000001403ba730
+ShoulderCam > Hook target (HookTargetViewOffset): 00000001403ba730 (rel: 0x3ba730)
+ShoulderCam > Pattern: f3 0f 10 83 ?? ?? 00 00 f3 44 0f 5c e8 f3 44 0f 11 63 ?? f3 44 0f 11 9b ?? ?? 00 00 
+ShoulderCam > Checking region: 0000000140000000 Z:\home\knap\Games\Windows\Elden Ring\Game\eldenring.exe
+ShoulderCam > Found signature at 00000001403b7b7e
+ShoulderCam > Hook target (HookTargetYOffset): 00000001403b7b7e (rel: 0x3b7b7e)
+ShoulderCam > Pattern: 8b 83 ?? ?? 00 00 48 8d 4c 24 ?? 89 83 ?? ?? 00 00 89 93 ?? ?? 00 00 48 c7 44 24 ?? 00 00 00 00 
+ShoulderCam > Checking region: 0000000140000000 Z:\home\knap\Games\Windows\Elden Ring\Game\eldenring.exe
+ShoulderCam > Found signature at 00000001403b77c9
+ShoulderCam > Hook target (HookInteractState): 00000001403b77c9 (rel: 0x3b77c9)
+ShoulderCam > Pattern: 74 0b 0f b6 db 33 c9 38 48 11 0f 44 d9 80 7e ?? 00 
+ShoulderCam > Checking region: 0000000140000000 Z:\home\knap\Games\Windows\Elden Ring\Game\eldenring.exe
+ShoulderCam > Found signature at 0000000140565003
+ShoulderCam > Hook target (HookCriticalAtk): 0000000140565005 (rel: 0x565005)
+ShoulderCam > Pattern: f3 0f 11 ?? ?? f3 0f 58 ?? 0f 2f ?? f3 0f 11 ?? 72 ?? f3 0f 10 ?? ?? ?? ?? ?? 
+ShoulderCam > Checking region: 0000000140000000 Z:\home\knap\Games\Windows\Elden Ring\Game\eldenring.exe
+ShoulderCam > Found signature at 0000000140e12a68
+ShoulderCam > Hook target (HookGetFrametime): 0000000140e12a68 (rel: 0xe12a68)
+ShoulderCam > EldenRing version: 2.6.0.0
+ShoulderCam > config file path: X:\Projects\elden-ring-mods\mods\ShoulderCam\dist\config.ini
+ShoulderCam > Allocating page at: 000000013fff0000
+ShoulderCam > Generated hook 'HookGetFrametime' from 0000000140e12a68 to 00006ffffbd580be at 000000013fff0000
+ShoulderCam > Enabling hook 'HookGetFrametime' from 0000000140e12a68 to 00006ffffbd580be
+ShoulderCam > Generated hook 'HookGetCameraData' from 00000001403b644f to 00006ffffbd58040 at 000000013fff001e
+ShoulderCam > Enabling hook 'HookGetCameraData' from 00000001403b644f to 00006ffffbd58040
+ShoulderCam > Generated hook 'HookCameraSettings' from 00000001403b1392 to 00006ffffbd580b6 at 000000013fff003e
+ShoulderCam > Enabling hook 'HookCameraSettings' from 00000001403b1392 to 00006ffffbd580b6
+ShoulderCam > Generated hook 'HookCameraOffset' from 00000001403b66f9 to 00006ffffbd580f0 at 000000013fff005d
+ShoulderCam > Enabling hook 'HookCameraOffset' from 00000001403b66f9 to 00006ffffbd580f0
+ShoulderCam > Generated hook 'HookTargetOffset' from 00000001403b9b17 to 00006ffffbd58199 at 000000013fff007d
+ShoulderCam > Enabling hook 'HookTargetOffset' from 00000001403b9b17 to 00006ffffbd58199
+ShoulderCam > (DisableCollisionCheck) replaced memory at 00000001403bac31
+ShoulderCam > Generated hook 'HookCollisionOffset' from 00000001403b755d to 00006ffffbd58174 at 000000013fff00a4
+ShoulderCam > Enabling hook 'HookCollisionOffset' from 00000001403b755d to 00006ffffbd58174
+ShoulderCam > Generated hook 'HookCollisionAdjust' from 00000001403b7631 to 00006ffffbd5818a at 000000013fff00c2
+ShoulderCam > Enabling hook 'HookCollisionAdjust' from 00000001403b7631 to 00006ffffbd5818a
+ShoulderCam > Generated hook 'HookInteractState' from 00000001403b77c9 to 00006ffffbd580c7 at 000000013fff00e1
+ShoulderCam > Enabling hook 'HookInteractState' from 00000001403b77c9 to 00006ffffbd580c7
+ShoulderCam > Generated hook 'HookCriticalAtk' from 0000000140565005 to 00006ffffbd580df at 000000013fff0100
+ShoulderCam > Enabling hook 'HookCriticalAtk' from 0000000140565005 to 00006ffffbd580df
+ShoulderCam > Finding application window...
+ShoulderCam > FindWindowExA: found window handle
+ShoulderCam > Found application window: ELDEN RING™
+ShoulderCam > Shoulder view off
+ShoulderCam > Shoulder view on
+ShoulderCam > Shoulder view off
+ShoulderCam > Shoulder view on
+ShoulderCam > Shoulder view off
+ShoulderCam > Shoulder view on
+ShoulderCam > Shoulder view off
+ShoulderCam > Shoulder view on
+ShoulderCam > Shoulder view off
+ShoulderCam > Shoulder view on
