@@ -79,7 +79,7 @@ into a home that changes as your journey does.
       repacked binder. Always wait for the .dcx to change, then unpack it again and check the bytes before shipping
   - [ ] Nomadic merchant with the Twin Maiden Husks' stock, arriving once Margit is defeated; check in-game
     - `c3200_9100` (entity 1043360720): model c3200 (nomadic merchants, Kalé), NpcParam 32001110 (a generic
-      "Nomadic Merchant"), ThinkParam 32000000 (Kalé's), at (−26.0, 65.2, −52.0)
+      "Nomadic Merchant"), ThinkParam 32000000 (Kalé's), at (−25.05, 64.80, −52.21), turned 180° to face in-game north
     - Talk `t600096000`: a copy of the Husks' own `t600001110` from `m11_10_00_00.talkesdbnd.dcx` (internal name changed),
       added to the open-world binder. It is voiceless, as the Husks are, and reads and sets the same Roundtable flags
       (11109xxx), so stock and Bell Bearings are shared with the Husks
