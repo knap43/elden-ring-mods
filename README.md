@@ -5,6 +5,7 @@ A collection of Elden Ring mods, loaded with [me3](https://github.com/garyttiern
 | Mod | Description |
 | --- | --- |
 | [HearthOfAsh](mods/HearthOfAsh) | Restores the Dragon-Burnt Ruins in Limgrave into a player home that grows as you progress. *(in development)* |
+| [BossMusicOnly](mods/BossMusicOnly) | Fight music only in fights with a boss health bar; ordinary fights stay quiet. *(in development)* |
 
 ## Layout
 
