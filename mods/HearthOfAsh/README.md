@@ -63,6 +63,16 @@ into a home that changes as your journey does.
     - A weapon rack and armour stand were tried and removed (2026-12-22): Elden Ring cannot put the player's own
       gear on a display. Ideas for later: a mannequin character dressed via `CharaInitParam`; displays that appear
       once you own a chosen item; a "donate" talk menu for a curated list of items.
+- [ ] Hub services, so the house can stand in for the Roundtable Hold
+  - [ ] Anvil with uncapped upgrades; check in-game
+    - Built as at the Church of Elleh: the anvil `AEG099_308_9000` is scenery, and an invisible helper `c0100_9100`
+      (entity 1043360710, NpcParam 500010000, ThinkParam 500000000) stands inside it and carries the talk script
+    - Elleh's script `t602006000` opens `OpenEnhanceShop(1)`, the capped smithing table; Hewg's opens `OpenEnhanceShop(0)`.
+      Ours, `t602096000`, is a byte-for-byte copy of Elleh's with that argument set to 0 (and its internal name changed),
+      added to `script/talk/m60_00_00_00.talkesdbnd.dcx`. The game's own anvils are untouched.
+      Note: this ships the whole open-world talk binder, so another mod that changes it would need merging.
+    - Event 1043360710 turns off the helper's gravity and collision (as event 1042360750 does at Elleh)
+  - [ ] Merchant with the Twin Maiden Husks' stock, arriving once Margit is defeated
 - [ ] Progress decorations
 - [ ] Visitors
 

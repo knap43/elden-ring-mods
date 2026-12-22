@@ -11,6 +11,8 @@
 $Event(0, Default, function() {
     // Hearth of Ash: Site of Grace in the house (grace chr 1043360950, spawn 1043360980)
     RegisterBonfire(1043360000, 1043361950, 0, 0, 0, 5);
+    // Hearth of Ash: anvil helper (invisible c0100, uncapped talk t602096000), set up as at the Church of Elleh
+    $InitializeEvent(0, 1043360710, 1043360710);
     $InitializeEvent(1, 1043362210, 1043360213, 30, 430008500);
     $InitializeEvent(2, 1043362210, 1043360214, 30, 430008501);
     $InitializeEvent(3, 1043362210, 1043360215, 30, 430008502);
@@ -394,4 +396,10 @@ $Event(1043363704, Restart, function() {
     }
     SetEventFlagID(1043369200, OFF);
     EndEvent();
+});
+
+// Hearth of Ash: keep the anvil's invisible helper in place and out of the way (as event 1042360750 at the Church of Elleh)
+$Event(1043360710, Restart, function(X0_4) {
+    DisableCharacterGravity(X0_4);
+    DisableCharacterCollision(X0_4);
 });
