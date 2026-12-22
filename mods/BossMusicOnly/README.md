@@ -8,18 +8,21 @@ while the ambient music of each area plays on as usual.
 
 ## Plan
 
-- [ ] Find what starts fight music outside boss fights (regulation.bin music params, NPC params or event scripts)
+- [x] Find what starts fight music outside boss fights
   - Most areas have a "battle" version of their theme (about 25: Limgrave, Caelid, Liurnia, Stormveil, catacombs,
-    caves, tunnels…); the game switches to it when enemies engage you. Boss and field-boss fights use their own tracks
-  - Suspected trigger: `SoundCommonIngameParam` (regulation.bin), 14 unlabelled rows of key/value strings; rows 400–402
-    and 500–502 hold the same values (5, 2, 1.5), which look like battle thresholds. Undocumented (no wiki page, no
-    Smithbox row names, Nightreign's copy unnamed too)
-  - Test 1: rows 400, 401, 500, 501 set to 999 and 402, 502 to 999.0 (vanilla 5, 2, 1.5): battle music no longer
-    starts (2026-12-23), but a tense cue, never heard before, plays when enemies spot you and ends after the fight
-  - Test 2: rows 200, 201 also set to 999.0 (vanilla 2.0, 3.0), to silence that alert cue; check in-game
-  - Fallback if the params are not it: replace each area's battle track with its normal one in the sound archives (sd)
-- [ ] Silence it for everything without a boss health bar, keeping ambient music and every boss theme
-- [ ] Check in-game: a camp or group of enemies (test case), a field boss, a main boss
+    caves, tunnels…). Every enemy has a threat level (`NpcParam.threatLv`); the game adds up the threat of the enemies
+    fighting you and starts the fight music once it reaches a threshold (`SoundCommonIngameParam` row 400 = 5, rows
+    400–402 and 500–502 = 5, 2, 1.5; rows 200, 201 = 2.0, 3.0 govern a short alert cue)
+  - Ordinary enemies have threat 1 (5,941 rows) or 0 (990); the 108 rows above 1 are all bosses and field bosses
+    (5 to 28: Tree Sentinel 12, Night's Cavalry 10, dragons up to 25–28). So five ordinary enemies start the area's battle
+    music, and a field boss starts his music on his own
+  - Field bosses show their health bar only while their fight music runs: common_func 90005870/90005871 wait for
+    `IF Field Battle BGM Active` with the boss's own threat level (passed in by each map), and 90005872 heats it up
+  - Tried and dropped: raising the thresholds to 999 silenced groups (and, with rows 200/201, the alert cue), but also
+    stopped field bosses from reaching them: the Tree Sentinel then had no health bar
+- [x] Silence it for ordinary enemies: every `threatLv` of 1 set to 0 (5,941 rows), bosses and field bosses untouched,
+  sound table back to vanilla. Side effect: no "about to be spotted" stealth eye over ordinary enemies (threat 0 hides it)
+- [ ] Check in-game: a camp or group of enemies (test case), the Tree Sentinel (music and health bar), a main boss
 
 ## Running
 
