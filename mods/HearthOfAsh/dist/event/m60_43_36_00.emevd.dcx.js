@@ -399,7 +399,7 @@ $Event(1043363704, Restart, function() {
 });
 
 // Hearth of Ash: keep the anvil's invisible helper in place and out of the way (as event 1042360750 at the Church of Elleh)
-$Event(1043360710, Restart, function(X0_4) {
-    DisableCharacterGravity(X0_4);
-    DisableCharacterCollision(X0_4);
+$Event(1043360710, Restart, function(chrEntityId) {
+    DisableCharacterGravity(chrEntityId);
+    DisableCharacterCollision(chrEntityId);
 });
