@@ -37,7 +37,8 @@ into a home that changes as your journey does.
       a plank panel `AEG030_918_9000` (height × 1.15) closes the gap north of the door at (−23.9, 65.3, −44.6)
   - [ ] Wall repair: holes and broken wall tops, patched with planks; check in-game
     - Plank wall `AEG030_735_9001` (scaled 0.65 × 0.9) over the crumbled end of the shelves' wall, near the door corner, at (−25.7, 65.3, −39.7);
-      a second, shorter one `AEG030_735_9002` (scaled 0.65 × 0.5) on top of it, up to the roof, at (−25.7, 70.5, −39.75)
+      a second, shorter one `AEG030_735_9002` (scaled 0.65 × 0.5) on top of it, up to the roof, at (−25.7, 69.5, −39.75);
+      a third `AEG030_735_9003` (scaled 0.65 × 0.8) to its left, under the roof's peak, at (−29.9, 69.3, −39.7)
     - Plank panel `AEG030_918_9001` over the seam where the two corner pieces meet in the bed's wall, at (−35.6, 65.3, −46.7), turned 90°
     - Note: Smithbox's compass treats +z as east and −x as north; these notes call the bed's wall "west" and the shelves' wall "north"
   - [ ] Lights: candles and wall sconces
