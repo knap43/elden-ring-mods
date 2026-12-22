@@ -375,7 +375,7 @@ extern "C" void CalcCameraOffset()
 
             float ViewOffsetY = XMMtoGLM(TargetViewOffset).y;
             int sign = ViewOffsetY > 0.f ? 1 : -1;
-            float ViewOffsetClamped = clamp(sign * sqrt(abs(safediv(ViewOffsetY, TargetViewMaxOffset))), -1.f, 1.f);
+            float ViewOffsetClamped = clamp(sign * sqrtf(fabsf(safediv(ViewOffsetY, TargetViewMaxOffset))), -1.f, 1.f);
             SideSwitch = InterpToF(SideSwitch, ViewOffsetClamped, 2.5f, Frametime);
             //SideSwitch = InterpToF(SideSwitch, ViewOffsetY > 0.f ? 1.f : -1.f, 1.f, Frametime);
         }
@@ -491,8 +491,8 @@ extern "C" void CalcCameraOffset()
     if (CameraData.bIsLockedOn)
     {
         // build local space from player to target
-        bool bNormSafe = glm::length(TargetPosInterp.xz - CameraData.LocPivotInterp.xz) > SMALL_FLOAT;
-        glm::vec3 charForward = bNormSafe ? glm::normalize((TargetPosInterp - CameraData.LocPivotInterp.xyz) * glm::vec3(1, 0, 1)) : CameraData.PrevWorldToPivot[2].xyz;
+        bool bNormSafe = glm::length(TargetPosInterp.xz() - CameraData.LocPivotInterp.xz()) > SMALL_FLOAT;
+        glm::vec3 charForward = bNormSafe ? glm::normalize((TargetPosInterp - CameraData.LocPivotInterp.xyz()) * glm::vec3(1, 0, 1)) : CameraData.PrevWorldToPivot[2].xyz();
         glm::vec3 up(0, 1, 0);
         glm::mat4x4 matLockon = glm::mat3x3(glm::cross(up, charForward), up, charForward);
         matLockon[3][3] = 1.f;
@@ -500,7 +500,7 @@ extern "C" void CalcCameraOffset()
         cameraOffsetLockon = matLockon * glm::vec4(Config.OffsetLockon * glm::vec3(SideSwitch, 1, 1), 1.f);
 
         // trick the game to think the target is further away when they get too close, to keep the camera behind the player
-        float distOverOffset = glm::length((CameraData.LocTarget.xyz - CameraData.LocPivotInterp.xyz) * glm::vec3(1, 0, 1)) * safediv(1.f, glm::length(Config.OffsetLockon * glm::vec3(2, 0, 2)));
+        float distOverOffset = glm::length((CameraData.LocTarget.xyz() - CameraData.LocPivotInterp.xyz()) * glm::vec3(1, 0, 1)) * safediv(1.f, glm::length(Config.OffsetLockon * glm::vec3(2, 0, 2)));
         float a = saturate(1 - distOverOffset);
         // I can't decide which is better
         nearTargetOffset += (matLockon * glm::vec4(Config.OffsetLockon, 1.f) * a).xyz();
@@ -508,7 +508,7 @@ extern "C" void CalcCameraOffset()
 
         if (Config.bUseTargetOffset)
         {
-            float targetDistance = glm::length((CameraData.LocTarget - CameraData.LocPivotInterp).xyz * glm::vec3(1, 0, 1));
+            float targetDistance = glm::length((CameraData.LocTarget - CameraData.LocPivotInterp).xyz() * glm::vec3(1, 0, 1));
             // this is dumb
             glm::vec3 targetOffset = cameraOffsetLockon * lerp(0.f, -.1f, smoothstep(2.f, 5.f, targetDistance)) * targetDistance;
             TargetOffset = GLMtoXMM(targetOffset);
@@ -539,7 +539,7 @@ UHookRelativeIntermediate HookGetCameraData(
     "HookGetCameraData",
     PATTERN_CAMERA_DATA,
     7,
-    &GetCameraData
+    (LPVOID)&GetCameraData
 );
 
 /*
@@ -557,7 +557,7 @@ UHookRelativeIntermediate HookCameraSettings(
     "HookCameraSettings",
     PATTERN_CAMERA_SETTINGS,
     6,
-    &GetCameraSettings
+    (LPVOID)&GetCameraSettings
 );
 
 /*
@@ -575,7 +575,7 @@ UHookRelativeIntermediate HookCameraOffset(
     "HookCameraOffset",
     PATTERN_CAMERA_OFFSET,
     7,
-    &SetCameraOffset
+    (LPVOID)&SetCameraOffset
 );
 
 /*
@@ -615,7 +615,7 @@ UHookRelativeIntermediate HookCollisionOffset(
     "HookCollisionOffset",
     PATTERN_COLLISION_OFFSET,
     5,
-    &SetCollisionOffset
+    (LPVOID)&SetCollisionOffset
 );
 
 /*
@@ -636,7 +636,7 @@ UHookRelativeIntermediate HookCollisionAdjust(
     "HookCollisionAdjust",
     PATTERN_COLLISION_ADJUST1,
     6,
-    &AdjustCollision
+    (LPVOID)&AdjustCollision
 );
 
 /*
@@ -654,7 +654,7 @@ UHookRelativeIntermediate HookTargetOffset(
     "HookTargetOffset",
     PATTERN_TARGET_OFFSET,
     8,
-    &SetTargetOffset,
+    (LPVOID)&SetTargetOffset,
     14
 );
 
@@ -673,7 +673,7 @@ UHookRelativeIntermediate HookTargetViewOffset(
     "HookTargetViewOffset",
     PATTERN_TARGET_VIEW_OFFSET,
     9,
-    &GetTargetViewOffset,
+    (LPVOID)&GetTargetViewOffset,
     0
 );
 
@@ -695,7 +695,7 @@ UHookRelativeIntermediate HookTargetYOffset(
     "HookTargetYOffset",
     PATTERN_TARGET_Y_OFFSET,
     8,
-    &TargetViewYOffset
+    (LPVOID)&TargetViewYOffset
 );
 
 /*
@@ -714,7 +714,7 @@ UHookRelativeIntermediate HookInteractState(
     "HookInteractState",
     PATTERN_INTERACT_STATE,
     6,
-    &GetInteractState
+    (LPVOID)&GetInteractState
 );
 
 /*
@@ -741,7 +741,7 @@ UHookRelativeIntermediate HookCriticalAtk(
     "HookCriticalAtk",
     PATTERN_CRITICAL,
     5,
-    &SetCrit,
+    (LPVOID)&SetCrit,
     2
 );
 
@@ -761,7 +761,7 @@ UHookRelativeIntermediate HookGetFrametime(
     "HookGetFrametime",
     PATTERN_FRAMETIME,
     5,
-    &GetFrametime
+    (LPVOID)&GetFrametime
 );
 
 std::string PWD;

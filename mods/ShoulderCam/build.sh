@@ -20,7 +20,7 @@ mkdir -p build dist
 
 "$CXX" -std=c++17 -O2 -shared -o dist/ShoulderCam.dll \
     -Isrc/include -Ibuild/glm \
-    -DWIN32_LEAN_AND_MEAN -DGLM_ENABLE_EXPERIMENTAL \
+    -DGLM_ENABLE_EXPERIMENTAL \
     -msse4.1 -fno-strict-aliasing -Wno-unknown-pragmas \
     src/dllmain.cpp src/data.S src/offset.S build/resource.o \
     -static -static-libgcc -static-libstdc++ -s \

@@ -29,7 +29,8 @@ distance are in its `[zoom]` section.
       `fopen` for `fopen_s`; config and log in the DLL's own folder (the original used `<game>\mods\<name>`)
 - [x] Add: swap-shoulder key, live zoom (along the camera line, inside the collision trace), `lockon-vanilla`,
       `start-enabled`; the hotkey loop now sleeps between polls (the original kept a CPU core busy)
-- [ ] Build (`./build.sh`) and load through me3
+- [x] Build with mingw-w64 (`./build.sh`): GLM swizzles as functions, explicit hook-target casts
+- [ ] Load through me3
 - [ ] Check in-game: toggle, shoulder swap, zoom with walls behind you, lock-on, resting and talking to NPCs
 
 ## Building
