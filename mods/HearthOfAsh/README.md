@@ -31,6 +31,11 @@ into a home that changes as your journey does.
   - [x] Check in-game: walls, arch and back door (2026-12-21)
   - [x] Check the timber roof in-game (2026-12-21)
   - [x] Level floor over the patchy stone and dirt: six wooden board tiles `AEG030_737_9000`–`9005` at height 54.31 (2 × 3, z scaled to 0.8; the model's origin is 11.04 m below the boards' top); checked in-game (2026-12-21)
+  - [ ] Doorway: wall up most of the great arch, leaving a smaller door; check in-game
+    - Stone archway with an open wooden double door `AEG270_768_9000` set into the arch at (−23.81, 65.3, −48.25), turned −90°
+    - Ruin wall `AEG700_012_1020` (scaled 0.62 × 0.6) fills the arch above it, at (−23.9, 71.42, −48.19)
+  - [ ] Wall repair: holes and broken wall tops
+  - [ ] Lights: candles and wall sconces
   - [ ] Furniture
 - [ ] Grace and bed
   - [x] Site of Grace "Hearth of Ash" in the house: shows in-game (2026-12-21)
