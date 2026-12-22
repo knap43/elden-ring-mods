@@ -39,6 +39,7 @@ into a home that changes as your journey does.
     - Hand-patched planks: a plank wall `AEG030_735_9000` (scaled 1.1 × 0.6) fills the arch above the door at (−23.9, 70.9, −48.31);
       a plank panel `AEG030_918_9000` (height × 1.15) closes the gap north of the door at (−23.9, 65.3, −44.6)
   - [x] Wall repair: holes and broken wall tops, patched with planks; checked (2026-12-22)
+    - `AEG030_735_9005` at (−34.3, 65.3, −53.55), scale (0.6, 0.9, 1): the gap in the south wall behind the anvil
     - Plank wall `AEG030_735_9001` (scaled 0.65 × 0.9) over the crumbled end of the shelves' wall, near the door corner, at (−25.7, 65.3, −39.7);
       a second, shorter one `AEG030_735_9002` (scaled 0.65 × 0.5) on top of it, up to the roof, at (−25.7, 69.5, −39.75);
       a third `AEG030_735_9003` (scaled 0.65 × 0.8) to its left, under the roof's peak, at (−29.9, 69.3, −39.7)
@@ -77,7 +78,7 @@ into a home that changes as your journey does.
     - Test with Elleh's own `t602006000`: the capped menu opens, so the helper is sound. The earlier failure: the
       wait patch never reached the game, because WitchyBND under umu-run can return before it has written the
       repacked binder. Always wait for the .dcx to change, then unpack it again and check the bytes before shipping
-  - [ ] Nomadic merchant with the Twin Maiden Husks' stock, arriving once Margit is defeated; check in-game
+  - [ ] Nomadic merchant with the Twin Maiden Husks' stock, arriving once Margit is defeated; shop checked, restore the Margit condition (test build)
     - `c3200_9100` (entity 1043360720): model c3200 (nomadic merchants, Kalé), NpcParam 32001110 (a generic
       "Nomadic Merchant"), ThinkParam 32000000 (Kalé's), at (−25.05, 64.80, −52.21), turned 180° to face in-game north
     - Talk `t600096000`: a copy of the Husks' own `t600001110` from `m11_10_00_00.talkesdbnd.dcx` (internal name changed),
