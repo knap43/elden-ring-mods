@@ -20,3 +20,6 @@
 
 # Per-mod build output (fetched libraries, object files)
 /mods/*/build/
+
+# Logs written by native plugins at runtime
+/mods/*/dist/*.log
