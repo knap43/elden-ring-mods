@@ -14,7 +14,9 @@ while the ambient music of each area plays on as usual.
   - Suspected trigger: `SoundCommonIngameParam` (regulation.bin), 14 unlabelled rows of key/value strings; rows 400–402
     and 500–502 hold the same values (5, 2, 1.5), which look like battle thresholds. Undocumented (no wiki page, no
     Smithbox row names, Nightreign's copy unnamed too)
-  - Test 1: rows 400, 401, 500, 501 set to 999 and 402, 502 to 999.0 (vanilla 5, 2, 1.5); check in-game
+  - Test 1: rows 400, 401, 500, 501 set to 999 and 402, 502 to 999.0 (vanilla 5, 2, 1.5): battle music no longer
+    starts (2026-12-23), but a tense cue, never heard before, plays when enemies spot you and ends after the fight
+  - Test 2: rows 200, 201 also set to 999.0 (vanilla 2.0, 3.0), to silence that alert cue; check in-game
   - Fallback if the params are not it: replace each area's battle track with its normal one in the sound archives (sd)
 - [ ] Silence it for everything without a boss health bar, keeping ambient music and every boss theme
 - [ ] Check in-game: a camp or group of enemies (test case), a field boss, a main boss
