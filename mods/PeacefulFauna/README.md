@@ -17,7 +17,6 @@ the Red Wolf of Radagon and the wolves Albinauric archers ride.
 | Bats | c4200, c4201, c5530 |
 | Scarabs | c4190-c4192, c6200-c6202 |
 
-*(in development)*
 
 ## Plan
 
@@ -27,7 +26,7 @@ the Red Wolf of Radagon and the wolves Albinauric archers ride.
       `battleEye_updateDist` (sight once a fight has begun) raised to the old `eye_dist`, so when hit they fight
       back and keep track of you
 - [x] Spirit ashes untouched: their AI rows are nine-digit (from 121000000), outside the set
-- [ ] Check in-game: dogs and rats in Limgrave, wolves, crabs on the coast, bats in a cave
+- [x] Checked in-game: dogs and rats in Limgrave, wolves, crabs on the coast, bats in a cave
 
 ## Running
 
