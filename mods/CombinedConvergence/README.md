@@ -1,6 +1,6 @@
 # CombinedConvergence
 
-[Convergence](https://www.nexusmods.com/eldenring/mods/3419) with [BossMusicOnly](../BossMusicOnly),
+Convergence with [BossMusicOnly](../BossMusicOnly),
 [PeacefulFauna](../PeacefulFauna), [ShoulderCam](../ShoulderCam) and Better Camera (if linked), on Convergence's own
 save `ER0000.cnv`. HearthOfAsh is left out: Convergence ships its own versions of four of its files (two event
 scripts, the grace talk script, the DLC item text), so the home would have to be merged into each.
