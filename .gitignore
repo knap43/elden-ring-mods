@@ -23,3 +23,7 @@
 
 # Logs written by native plugins at runtime
 /mods/*/dist/*.log
+
+# Convergence version: local build from Convergence files, never committed
+/mods/CombinedConvergence/dist/
+/mods/CombinedConvergence/work/

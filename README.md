@@ -9,6 +9,7 @@ A collection of Elden Ring mods, loaded with [me3](https://github.com/garyttiern
 | [ShoulderCam](mods/ShoulderCam) | Optional over-the-shoulder camera with live zoom and a shoulder-swap key (native plugin, based on CameraOffset). *(in development)* |
 | [PeacefulFauna](mods/PeacefulFauna) | Dogs, rats, wolves and other animals ignore you until attacked. |
 | [Combined](mods/Combined) | All of the above at once, on its own save: `./play.sh` |
+| [CombinedConvergence](mods/CombinedConvergence) | Convergence with BossMusicOnly, PeacefulFauna and ShoulderCam: `./play-convergence.sh` |
 
 ## Layout
 

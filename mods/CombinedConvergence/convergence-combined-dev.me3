@@ -1,0 +1,43 @@
+profileVersion = "v1"
+# Development profile: the Convergence version plus the Elden Ring Practice Tool (right shift at start).
+# Run ./setup.sh (play-convergence.sh does) to build dist/ and link tools/convergence; see README.
+savefile = "ER0000.cnv"
+
+[[supports]]
+game = "eldenring"
+
+# Convergence's files plus the merged regulation, as one package
+[[package]]
+id = "convergence-combined"
+path = "./dist"
+
+# Convergence's own plugins, as in its convergence.me3
+[[natives]]
+path = "../../tools/convergence/mod/dll/ErdTools.dll"
+
+[[natives]]
+path = "../../tools/convergence/mod/dll/erdyes.dll"
+
+[[natives]]
+path = "../../tools/convergence/mod/dll/ertransmogrify.dll"
+
+[[natives]]
+path = "../../tools/convergence/mod/dll/Scripts-Data-Exposer-FS.dll"
+
+[[natives]]
+path = "../../tools/convergence/mod/dll/er_torrent_skin_slots.dll"
+
+[[natives]]
+path = "../../tools/convergence/mod/dll/unlock_wwise_states_er.dll"
+
+# Ours
+[[natives]]
+path = "../ShoulderCam/dist/ShoulderCam.dll"
+
+# Better Camera by Aporiuss (Nexus 10664), not redistributed: tools/bettercamera is a local, gitignored link
+[[natives]]
+path = "../../tools/bettercamera/bettercamera.dll"
+optional = true
+
+[[natives]]
+path = "../../tools/practice-tool/dinput8.dll"
