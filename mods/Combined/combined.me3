@@ -1,0 +1,19 @@
+profileVersion = "v1"
+# Every mod in this repo at once, on its own save file (a fresh character).
+# dist/ holds a merged regulation.bin (see README) and links to HearthOfAsh's map, event, text and script files.
+savefile = "ER0000.all"
+
+[[supports]]
+game = "eldenring"
+
+[[package]]
+id = "combined"
+path = "./dist"
+
+[[natives]]
+path = "../ShoulderCam/dist/ShoulderCam.dll"
+
+# Better Camera by Aporiuss (Nexus 10664), not redistributed: tools/bettercamera is a local, gitignored link
+[[natives]]
+path = "../../tools/bettercamera/bettercamera.dll"
+optional = true
