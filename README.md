@@ -7,6 +7,7 @@ A collection of Elden Ring mods, loaded with [me3](https://github.com/garyttiern
 | [HearthOfAsh](mods/HearthOfAsh) | Restores the Dragon-Burnt Ruins in Limgrave into a player home that grows as you progress. *(in development)* |
 | [BossMusicOnly](mods/BossMusicOnly) | Fight music only in fights with a boss health bar; ordinary fights stay quiet. |
 | [ShoulderCam](mods/ShoulderCam) | Optional over-the-shoulder camera with live zoom and a shoulder-swap key (native plugin, based on CameraOffset). *(in development)* |
+| [PeacefulFauna](mods/PeacefulFauna) | Dogs, rats, wolves and other animals ignore you until attacked. *(in development)* |
 
 ## Layout
 
